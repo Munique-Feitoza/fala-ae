@@ -51,8 +51,11 @@ fala-ae/
 
 ## Roadmap
 
-- [x] **Fase 0 — Fundação e Documentação:** Definição da visão, arquitetura de segurança e criação do repositório.
-- [ ] **Fase 1 — Núcleo Criptográfico (`packages/crypto`):** Geração de chaves (Ed25519/X25519), troca de segredo compartilhado, cifra autenticada (XChaCha20-Poly1305) e testes unitários.
-- [ ] **Fase 2 — Servidor Relay Zero-Knowledge (`apps/server`):** Registro de chaves públicas, WebSocket em tempo real e fila offline com autoexclusão após entrega.
-- [ ] **Fase 3 — App Mobile MVP (`apps/mobile`):** Onboarding local, lista de conversas, chat 1-a-1 cifrado, verificação de segurança por QR Code e painel **Escudo Fala Aê**.
-- [ ] **Fase 4 — Mídia Cifrada e Grupos:** Áudio e fotos cifrados antes do envio, grupos e notificações push sem vazamento de conteúdo.
+- [x] **Fase 0 — Fundação e Documentação:** Definição da visão, arquitetura de segurança e governança.
+- [x] **Fase 1 — Núcleo Criptográfico (`packages/crypto`):** Geração de chaves (Ed25519/X25519), cifra autenticada (XChaCha20-Poly1305) e assinaturas anti-falsificação.
+- [x] **Fase 2 — Servidor Relay Zero-Knowledge (`apps/server`):** WebSocket autenticado por assinatura e autoexclusão após entrega.
+- [x] **Fase 3 — App Mobile MVP (`apps/mobile`):** Chat 1-a-1 cifrado em tempo real, bolinhas de status (enviado / visto), painel **Escudo Fala Aê** e temas **Arara Azul** e **Cachorro Caramelo** (claro e escuro).
+- [ ] **Fase 4 — Expressão e Mídia Cifrada:** Emojis, figurinhas e **figurinhas com som** (com busca integrada), além de áudios e fotos cifrados no aparelho antes do envio.
+- [ ] **Fase 5 — Publicação na Internet e Escala:** Cadastro por número em produção, grupos cifrados e infraestrutura HTTPS/WSS em servidor próprio.
+
+📋 Veja a lista detalhada em **[Tarefas do Projeto](docs/TAREFAS.md)** e o guia de **[Publicação na Internet](docs/PUBLICACAO_NA_INTERNET.md)**.

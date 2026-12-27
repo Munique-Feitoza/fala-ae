@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Fala Aê",
+    "slug": "fala-ae",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.com.falaae.app"
+    },
+    "android": {
+      "package": "br.com.falaae.app",
+      "permissions": []
+    }
+  }
+}

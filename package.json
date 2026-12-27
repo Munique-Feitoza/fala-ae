@@ -1,0 +1,15 @@
+{
+  "name": "fala-ae",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mensageiro brasileiro focado em privacidade real, criptografia ponta a ponta e zero IA invasiva.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test:crypto": "npm --workspace=@fala-ae/crypto test",
+    "dev:server": "npm --workspace=@fala-ae/server run dev",
+    "dev:mobile": "npm --workspace=@fala-ae/mobile run start"
+  }
+}
